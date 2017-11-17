@@ -25,3 +25,14 @@ Use w4_03 and w4_04 examples for reference.
 ![https://raw.githubusercontent.com/whoisbma/Code_1_FA17/master/misc/patterns0.png](https://raw.githubusercontent.com/whoisbma/Code_1_FA17/master/misc/patterns0.png)
 
 ![https://raw.githubusercontent.com/whoisbma/Code_1_FA17/master/misc/patterns1.png](https://raw.githubusercontent.com/whoisbma/Code_1_FA17/master/misc/patterns1.png)
+
+### 3- Random Walker 
+
+Same idea - use the random walker concept to create an original visual form.
+
+Try giving different probabilities for moving in different directions, drawing multiple shapes, drawing different shapes depending on position, mapping values for color or size, and so on.
+
+Use w4_05 for reference.
+
+![https://raw.githubusercontent.com/whoisbma/Code_1_FA17/master/misc/walker.png](https://raw.githubusercontent.com/whoisbma/Code_1_FA17/master/misc/walker.png)
+
