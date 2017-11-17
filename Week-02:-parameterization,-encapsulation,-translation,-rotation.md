@@ -6,7 +6,7 @@ A key word here is "interactive" - this means that your program should respond t
 
 As far as what encompasses a "scene" - I'll leave this up to you.
 
-[Reference code is here: https://github.com/whoisbma/Code_1_FA17/tree/master/week-02](Reference code is here: https://github.com/whoisbma/Code_1_FA17/tree/master/week-02)
+Reference code is here: [https://github.com/whoisbma/Code_1_FA17/tree/master/week-02](https://github.com/whoisbma/Code_1_FA17/tree/master/week-02)
 
 There are a few other goals to hit for this to be complete:
 
