@@ -10,4 +10,4 @@ Create a conditional flow chart based on anything you like (be creative please).
 
 Here's an example from what I came up with in class while I was feeling hungry:
 
-![Code_1_FA17/misc/conditional flow diagram.jpg](Code_1_FA17/misc/conditional flow diagram.jpg)
+![https://github.com/whoisbma/Code_1_FA17/blob/master/misc/conditional%20flow%20diagram.jpg?raw=true](https://github.com/whoisbma/Code_1_FA17/blob/master/misc/conditional%20flow%20diagram.jpg?raw=true)
