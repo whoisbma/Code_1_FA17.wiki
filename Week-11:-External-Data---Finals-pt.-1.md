@@ -1,3 +1,12 @@
+## Topics
+
+* Final Project meetings
+* External data
+* CSV, XML, JSON
+* Web APIs, API keys, HTTP requests
+
+## Homework
+
 ### Finals Part 1
 
 Your task for the final is to design and develop a **creative, robust, interactive system** and both playtest live and document it. Breaking it down:
