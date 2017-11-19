@@ -1,1 +1,1 @@
-Welcome to the Code_1_FA17 wiki!
+Assignments are duplicated here from canvas, navigate via the pages panel to the right.
