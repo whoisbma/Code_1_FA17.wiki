@@ -1,4 +1,11 @@
-Congrats to everybody who made it through the midterm yesterday. I'll have some comments on your submission. 
+## Topics
+
+* MIDTERM EXAM
+* Oscillation, trigonometric functions
+
+## Homework
+
+Congrats to everybody who made it through the midterm. I'll have some comments on your submission. 
 
 Check out the answers here: [https://github.com/whoisbma/Code_1_FA17/tree/master/week-09/midterm](https://github.com/whoisbma/Code_1_FA17/tree/master/week-09/midterm)
 
