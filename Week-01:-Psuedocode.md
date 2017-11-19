@@ -1,4 +1,14 @@
-For next week:
+## Class Topics:
+
+* The computer and the programmer exercise
+* Process art, early computer artists
+* Pseudocode
+* Storing values and operating on values - variables and functions
+* Processing IDE, console
+* Basic arithmetic
+* `Mouse` and `width`/`height` system variables
+
+## Homework
 
 Go to [https://processing.org/reference/](https://processing.org/reference/) and find a drawing function to experiment with. Look for the 2D Primitives section. Try using them and see what happens.
 
