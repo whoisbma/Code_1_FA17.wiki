@@ -1,3 +1,17 @@
+## Topics
+
+* Drawing, incrementing, calculating
+* Functions to package ideas, encapsulation, scope, arguments/parameters
+* Fill/stroke
+* Function overloading (G, GA, RGB, RGBA, hex, color type)
+* Additional drawing functions 
+* Debugging
+* `void` functions
+* Moving the pen vs. moving the canvas - translation, rotation
+* Binary, base10/base8/base4/base2 counting
+
+## Homework
+
 ### Code
 
 The homework this week is to **create an interactive scene** using the techniques we learned in class. Post your code directly into the submission text area.
