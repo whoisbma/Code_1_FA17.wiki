@@ -1,3 +1,13 @@
+## Topics
+
+* `map()` review
+* `mousePressed` vs. `mousePressed()`
+* Simple trigonometry, pythagorean theorem, `dist()`
+* Buttons, button states
+* While loops, for loops, 2D nested loops, 3D nested loops, break, `switch`
+
+## Homework
+
 Now that we've gotten to loops, we have covered around 80% of all the basic tools available to us - variables, branching (conditionals), repetition (loops), logical operations, math operations, functions. We almost have a full picture of all the fundamentals.
 
 ### EXAMPLE CODE
