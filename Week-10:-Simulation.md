@@ -1,3 +1,12 @@
+## Topics 
+
+* Pong games by Pippin Barr
+* Oscillation review
+* Physics, easing, `atan2()`
+* Vectors
+
+## Homework
+
 This is due right before class instead of the night before, since I'm getting this to you a little later than usual.
 
 There's a lot to do here, dedicate some time this weekend.
