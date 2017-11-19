@@ -1,3 +1,12 @@
+## Topics 
+
+* Discuss midterm test
+* Array review - convert sets of variables to arrays manually and programmatically
+* 2d arrays
+* Image processing, `get()`, histograms, pixels array, frame buffer
+
+## Homework
+
 ### Example Code:
 
 [https://github.com/whoisbma/Code_1_FA17/tree/master/week-07](https://github.com/whoisbma/Code_1_FA17/tree/master/week-07)
