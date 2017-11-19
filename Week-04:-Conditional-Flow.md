@@ -1,3 +1,14 @@
+## Topics
+
+* Quiz 1 - pseudocode, variables, system variables, functions, scope, pure functions, side-effects of functions, encapsulation, binary, hexadecimal, bit, byte, coordinate system, translation, function return, object
+`random()`
+* Boolean logic, logical operators, if, else, else if, 
+* Repeating patterns
+* Random walker
+* `map()`
+
+## Homework
+
 Reading assignment is chapter 4 of Form and Code. Post comments on the discussion board.
 
 Code examples are here: [https://github.com/whoisbma/Code_1_FA17/tree/master/week-04](https://github.com/whoisbma/Code_1_FA17/tree/master/week-04)
