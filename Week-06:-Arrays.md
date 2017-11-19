@@ -1,3 +1,12 @@
+## Topics
+
+* Git/Github
+* Bouncing ball
+* Arrays of values, using arrays in loops, why use arrays
+* Mouse trail
+
+## Homework 
+
 We have one more major topic to cover and then the fundamentals of programming will be part of your arsenal.
 
 **This week's example code:** [https://github.com/whoisbma/Code_1_FA17/tree/master/week-06](https://github.com/whoisbma/Code_1_FA17/tree/master/week-06)
