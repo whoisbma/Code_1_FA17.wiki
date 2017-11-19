@@ -1,3 +1,18 @@
+## Topics 
+
+* Coordinate system review, scaling
+* Function encapsulation review
+* Pure functions or side effects
+* Complex data types
+* `scale`, `PushMatrix()`, `popMatrix()`
+* Github/Gist/Git refresher
+* Hexadecimal, base 16
+* Color() function vs. color data type 
+* Functions and return types, functions that return objects
+* Drawing images, accessing the PImage’s fields and methods, PImage object as complex data type
+
+##Homework
+
 No class next week apparently, so this is due on the 27th.
 
 Examples: [https://github.com/whoisbma/Code_1_FA17/tree/master/week-03](https://github.com/whoisbma/Code_1_FA17/tree/master/week-03)
