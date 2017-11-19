@@ -1,5 +1,6 @@
-## Class Topics:
+## Topics:
 
+* What is code, what is programming
 * The computer and the programmer exercise
 * Process art, early computer artists
 * Pseudocode
