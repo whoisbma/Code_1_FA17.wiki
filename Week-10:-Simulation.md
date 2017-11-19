@@ -4,6 +4,7 @@
 * Oscillation review
 * Physics, easing, `atan2()`
 * Vectors
+* Conway’s Life, Flocking
 
 ## Homework
 
