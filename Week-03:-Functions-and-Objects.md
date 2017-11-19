@@ -11,7 +11,7 @@
 * Functions and return types, functions that return objects
 * Drawing images, accessing the PImage’s fields and methods, PImage object as complex data type
 
-##Homework
+## Homework
 
 No class next week apparently, so this is due on the 27th.
 
