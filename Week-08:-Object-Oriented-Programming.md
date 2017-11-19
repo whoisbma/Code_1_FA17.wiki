@@ -1,3 +1,12 @@
+## Topics 
+
+* Review pdf results
+* Casey Reas and other artists
+* Objects, classes, arraylists
+* Bouncing ball as class
+* Particles, particle systems
+* Other languages, dynamic arrays, implicit typing, implicit type conversion vs explicit
+
 ### Code Examples
 
 [https://github.com/whoisbma/Code_1_FA17/tree/master/week-08](https://github.com/whoisbma/Code_1_FA17/tree/master/week-08)
