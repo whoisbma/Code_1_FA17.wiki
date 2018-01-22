@@ -1,6 +1,5 @@
 ## Topics 
 
-* Pong games by Pippin Barr
 * Oscillation review
 * Physics, easing, `atan2()`
 * Vectors
